@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pandas
+streamlit
+plotly
+openpyxl
+python-multipart

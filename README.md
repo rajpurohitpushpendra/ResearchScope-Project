@@ -14,6 +14,26 @@ The platform also supports uploading custom CSV and Excel datasets for research 
 - **REST API:** Access research records and analytics through FastAPI endpoints.
 - **CSV Export:** Download filtered research data.
 
+- ## 👥 Team & Contributors
+
+**1. Pushpendra Rajpurohit**
+- Role: Backend & Data Processing
+- OpenAlex API Integration
+- Data Cleaning & Preprocessing
+- FastAPI Backend & Analytics Logic
+- Backend Testing
+
+**2. Gourav Singh**
+- GitHub: [gourav-singh01](https://github.com/gourav-singh01)
+- Role: Frontend & Dashboard Development
+- Streamlit Dashboard & UI Design
+- Interactive Visualizations & Filters
+- CSV/Excel Upload Workflow
+- Dashboard Testing
+
+**Project:** ResearchScope – Research Paper Analytics Dashboard  
+**Tech Stack:** Python, Streamlit, FastAPI, Pandas, OpenAlex API
+
 ## Tech Stack
 
 | Category | Technologies |
